@@ -1,6 +1,6 @@
 {
   "version": "2026-12-15",
-  "updatedAt": "2026-12-15T06:40:02Z",
+  "updatedAt": "2026-12-15T07:40:02Z",
   "provinces": {
     "AH": {
       "电信": [
@@ -119,19 +119,10 @@
     "FJ": {
       "电信": [
         {
-          "ip": "101.226.4.6",
-          "score": 0,
-          "source": "dns"
-        },
-        {
           "ip": "106.126.10.28",
-          "score": 0,
-          "source": "cdn"
-        },
-        {
-          "ip": "202.101.172.35",
-          "score": 0,
-          "source": "gateway"
+          "score": 95,
+          "source": "cdn",
+          "tcp80": true
         }
       ],
       "移动": [
